@@ -1,0 +1,7 @@
+<mat-card tabindex="0">
+  <mat-card-content>
+    <img [src]="product().imageUrl" [alt]="product().imageAlt" height="200" width="200" />
+    <mat-checkbox [formControl]="product().isChecked" />
+    <p>{{ product().price | currency: 'ILS' }}</p>
+  </mat-card-content>
+</mat-card>
